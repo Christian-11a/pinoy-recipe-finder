@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root{
+--accent: #ef4444; /* warm red accent */
+}
+
+html,body,#root{ height:100%; }
+body { @apply bg-slate-50 text-slate-800 antialiased; }
+
+/* small utility animation for cards */
+.card-fade{ transition: transform .22s ease, box-shadow .22s ease, opacity .22s ease; }
+.card-fade:hover{ transform: translateY(-6px); box-shadow: 0 10px 30px rgba(2,6,23,0.08); }
